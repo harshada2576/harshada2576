@@ -23,7 +23,7 @@
 
 Aspiring **Software Developer** with strong foundations in Java, Python, SQL, and Full-Stack Development. I build web apps, REST APIs, and AI-powered tools through academic, hackathon, and industry projects — and I'm always up for a good debugging challenge.
 
-- 🎓 B.Tech in Computer Engineering (Minor: Robotics & Automation) — **Vidyalankar Institute of Technology, Mumbai** · CGPA **9.335**
+- 🎓 B.Tech in Computer Engineering (Minor: Robotics & Automation) — **Vidyalankar Institute of Technology, Mumbai** · CGPA **9.44**
 - 💼 Full Stack Web Development Trainee @ **L&T Skill Trainers Academy** — built the auth module (login, registration, password reset, email verification) for an enterprise ERP as part of a 22-member dev team
 - 🏆 MumbaiHacks 2025 (Round 2 qualifier) · Smart India Hackathon 2025 participant
 - 🌱 Currently deepening skills in FastAPI, Django, and advanced DSA
